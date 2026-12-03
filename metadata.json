@@ -1,0 +1,8 @@
+{
+  "name": "Smart Study Helper",
+  "description": "AI-powered academic assistant for university students featuring chat tutoring, step-by-step math solving, study notes generation, interactive MCQ quizzes, and English language coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
